@@ -1,0 +1,6 @@
+streamlit
+llama-cpp-python==0.2.90
+fastembed
+faiss-cpu
+huggingface_hub
+numpy
